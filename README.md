@@ -6,21 +6,6 @@ I'm **Haftamu Kebede Yigzaw**,a Senior Software Engineer and EdTech Specialist w
 
 ---
 
-### About Me
-- **Core Expertise**: Open edX (Tutor, XBlocks, MFEs), Python (Django), React.js / Node.js, REST APIs & LTI 1.3, SSO (SAML, OAuth2, Keycloak), Payment Gateway Integration
-
-- **Passion**: Software Engineer and EdTech specialist with over a decade of experience in application development, systems integration, and higher education. M.Sc. in Information Technology and B.Sc. in Computer Science from Jimma University.
-
-- **Growth**: Continuously learning and exploring new technologies
-
-- **Collaboration**: Open to open-source contributions and research collaborations
-
-- **Focus**: Building innovative solutions and solving complex problems
-
-- **Beyond Code**: Technology, innovation, and continuous improvement
-
----
-
 ### Open Source Contributions to Open edX & eSHE
 
 I am an active core contributor to the Open edX ecosystem, currently engineering enterprise solutions for the **ASU/MOE eSHE program** (via OpenCraft). My work focuses on API-driven role provisioning, enterprise system integration, data migration integrity, and platform security.
