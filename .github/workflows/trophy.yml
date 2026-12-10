@@ -21,8 +21,11 @@ jobs:
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
           username: haftamuk
-          output_path: trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          file: trophy.svg               # ✅ Correct parameter
+          token: ${{ secrets.TROPHY_TOKEN }} # ✅ Use PAT secret
+          theme: tokyonight              # Optional: match your README theme
+          no-frame: true                 # Optional: hide frames
+          no-background: true            # Optional: transparent background
 
       - name: Commit trophy.svg
         run: |
