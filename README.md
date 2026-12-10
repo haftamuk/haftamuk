@@ -45,15 +45,15 @@ I'm **Haftamu Kebede Yigzaw**, and this profile is a glimpse into my journey as 
 
 ### Achievement Gallery
 <!-- Option A: Volunteer-hosted endpoint (works out of the box) -->
-<div align="center">
+<!-- <div align="center">
   <img src="https://gh-trophy.cdnsoft.net/?username=haftamuk&theme=tokyonight&no-frame=true&row=1&column=6&margin-h=10&margin-w=10" alt="GitHub Profile Trophy" />
-</div>
+</div> -->
 
-<!-- Option B: Permanent local trophy (uncomment after setting up the GitHub Action)
+<!-- Option B: Permanent local trophy (uncomment after setting up the GitHub Action) -->
 <div align="center">
   <img src="./trophy.svg" alt="GitHub Profile Trophy" />
 </div>
--->
+
 
 ---
 
