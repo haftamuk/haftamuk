@@ -70,13 +70,9 @@ I'm **Haftamu Kebede Yigzaw**, and this profile is a glimpse into my journey as 
 
 ---
 
-### Latest Articles
-I also write about technology and innovation:
-
+### Instructional Design Webdesign Portfolio
 <!-- BLOG-POST-LIST:START -->
-- [Your Latest Article Title](https://your-blog.com/latest-article)
-- [Another Great Article](https://your-blog.com/another-article)
-- [Tech Insights and Tips](https://your-blog.com/tech-insights)
+- [Instructional Design Web Portfolio](https://haftamuk.github.io/WebDesignPortfolio/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
